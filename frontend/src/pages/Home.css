@@ -1,0 +1,723 @@
+.home{
+    background:#fafafa;
+     margin-top:10px;
+}
+
+/* Hero */
+
+.hero{
+    max-width:1200px;
+    margin:auto;
+    padding:80px 20px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+}
+
+.hero-content{
+    flex:1;
+}
+
+.tag{
+    background:#ffe5e5;
+    color:#d90429;
+    padding:8px 15px;
+    border-radius:20px;
+    font-size:14px;
+}
+
+.hero-content h1{
+    margin-top:25px;
+    font-size:60px;
+    font-weight:bold;
+}
+
+.hero-content span{
+    color:#d90429;
+}
+
+.hero-content p{
+    margin:20px 0;
+    color:#666;
+    font-size:18px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:15px;
+}
+
+.hero-buttons button{
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    background:#d90429;
+    color:white;
+    cursor:pointer;
+}
+
+.outline-btn{
+    background:white !important;
+    border:2px solid #d90429 !important;
+    color:#d90429 !important;
+}
+
+.hero-image{
+    flex:1;
+}
+
+.hero-image img{
+    width:100%;
+    border-radius:20px;
+    object-fit:cover;
+    transform:translateY(-10px);
+    border-color:#d90429;
+    box-shadow:0 15px 100px rgba(217,4,41,0.2);
+    color:#d90429;
+}
+
+/* Blood Groups */
+
+.blood-section{
+    padding:70px 20px;
+    text-align:center;
+}
+
+.blood-grid{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    max-width:1100px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.blood-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    border:1px solid #eee;
+    font-size:25px;
+    cursor:pointer;
+    transition:all 0.3s ease;
+    box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+
+.blood-card:hover{
+    transform:translateY(-10px);
+    border-color:#d90429;
+    box-shadow:0 15px 30px rgba(217,4,41,0.2);
+    color:#d90429;
+}
+
+.blood-card h3{
+    margin-top:10px;
+    transition:0.3s;
+}
+
+.blood-card:hover h3{
+    transform:scale(1.1);
+}
+
+.blood-card:hover{
+    background:linear-gradient(135deg,#fff,#fff5f5);
+}
+
+/* Emergency */
+
+.emergency-banner{
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 70px 40px;
+    text-align: center;
+    color: white;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #d90429, #ef233c);
+    box-shadow: 0 15px 40px rgba(217, 4, 41, 0.25);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.emergency-banner:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 25px 50px rgba(217, 4, 41, 0.35);
+}
+
+.emergency-banner h2{
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.emergency-banner p{
+    font-size: 18px;
+    max-width: 650px;
+    margin: auto;
+    opacity: 0.95;
+    line-height: 1.7;
+}
+
+.emergency-banner button{
+    margin-top: 30px;
+    padding: 14px 35px;
+    border: none;
+    border-radius: 50px;
+    background: white;
+    color: #d90429;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.emergency-banner button:hover{
+    background: #ffe5e9;
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(255,255,255,0.25);
+}
+
+.emergency-banner::before{
+    content: "🩸";
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    font-size: 70px;
+    opacity: 0.12;
+}
+
+.emergency-banner::after{
+    content: "🚨";
+    position: absolute;
+    right: 30px;
+    bottom: 20px;
+    font-size: 80px;
+    opacity: 0.12;
+}
+
+.footer{
+    background:#0d0d0d;
+    color:white;
+    margin-top:80px;
+}
+
+.footer-container{
+    max-width:1200px;
+    margin:auto;
+    padding:60px 20px;
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:50px;
+}
+
+.footer-logo h2{
+    color:#d90429;
+    margin-bottom:15px;
+}
+
+.footer-logo p{
+    color:#bbb;
+    line-height:1.8;
+}
+
+.footer-links h4,
+.footer-contact h4{
+    margin-bottom:20px;
+    color:white;
+}
+
+.footer-links{
+    display:flex;
+    flex-direction:column;
+}
+
+.footer-links a{
+    text-decoration:none;
+    color:#bbb;
+    margin-bottom:12px;
+    transition:0.3s;
+}
+
+.footer-links a:hover{
+    color:#d90429;
+    padding-left:8px;
+}
+
+.footer-contact p{
+    color:#bbb;
+    margin-bottom:12px;
+}
+
+.footer-bottom{
+    border-top:1px solid #222;
+    text-align:center;
+    padding:20px;
+    color:#888;
+}
+
+
+.login-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f8f9fa;
+    padding:40px;
+}
+
+.login-card{
+    width:100%;
+    max-width:500px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.login-card h2{
+    text-align:center;
+    color:#d90429;
+    margin-bottom:25px;
+}
+
+.role-selection{
+    display:flex;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.role-selection button{
+    flex:1;
+    padding:12px;
+    border:none;
+    background:#eee;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.role-selection button.active{
+    background:#d90429;
+    color:white;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+form input{
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    outline:none;
+}
+
+form input:focus{
+    border-color:#d90429;
+}
+
+.login-btn{
+    background:#d90429;
+    color:white;
+    border:none;
+    padding:14px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.login-btn:hover{
+    background:#b60320;
+}
+
+.register-link{
+    text-align:center;
+    margin-top:20px;
+    color:#666;
+}
+
+.donor-container{
+    max-width:1200px;
+    margin:auto;
+    padding:50px 20px;
+    display:flex;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.donor-form,
+.donor-card{
+    flex:1;
+    min-width:350px;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.donor-form h2,
+.donor-card h3{
+    color:#d90429;
+    margin-bottom:20px;
+}
+
+.donor-form form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.donor-form input,
+.donor-form select{
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+.donor-form button{
+    background:#d90429;
+    color:white;
+    border:none;
+    padding:14px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.donor-form button:hover{
+    background:#b60320;
+}
+
+.donor-card{
+    border:3px solid #d90429;
+    background:white;
+    max-width:400px;
+}
+
+.slot{
+    margin-top:20px;
+    padding:10px;
+    background:#e8ffe8;
+    border-radius:10px;
+    font-weight:bold;
+}
+.download-btn{
+    margin-top:20px;
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#d90429;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.download-btn:hover{
+    background:#b60320;
+}
+
+.emergency-container{
+    max-width:1200px;
+    margin:auto;
+    padding:50px 20px;
+    display:flex;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.emergency-form,
+.request-card{
+    flex:1;
+    min-width:350px;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.emergency-form h2,
+.request-card h3{
+    color:#d90429;
+    margin-bottom:20px;
+}
+
+.emergency-form form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.emergency-form input,
+.emergency-form select{
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+.emergency-form button{
+    background:#d90429;
+    color:white;
+    border:none;
+    padding:14px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.emergency-form button:hover{
+    background:#b60320;
+}
+
+.request-card{
+    border:3px solid #d90429;
+}
+
+.alert-status{
+    margin-top:20px;
+    background:#ffe6e6;
+    color:#d90429;
+    padding:12px;
+    border-radius:10px;
+    font-weight:bold;
+}
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:#d90429;
+    z-index:9999;
+    padding:11px 0;
+}
+
+.nav-container{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.navbar-brand{
+    color:white;
+    text-decoration:none;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.nav-link{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:500;
+}
+
+.nav-link:hover{
+    color:#ffd6dc;
+}
+
+.dropdown{
+    position:relative;
+}
+
+.dropbtn{
+    background:none;
+    border:none;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    padding:0;
+}
+
+.dropdown-content{
+    display:none;
+    position:absolute;
+    top:35px;
+    left:0;
+    min-width:200px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    z-index:10000;
+}
+
+.dropdown-content a{
+    display:block;
+    padding:12px 15px;
+    text-decoration:none;
+    color:black;
+}
+
+.dropdown-content a:hover{
+    background:#f5f5f5;
+}
+
+.dropdown:hover .dropdown-content{
+    display:block;
+}
+
+
+
+
+
+
+
+
+
+
+.register-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f5f7fa;
+    padding:20px;
+}
+
+.register-card{
+    width:100%;
+    max-width:550px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.register-card h2{
+    text-align:center;
+    color:#d90429;
+    margin-bottom:25px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+form input,
+form select,
+form textarea{
+    width:100%;
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:15px;
+    box-sizing:border-box;
+}
+
+form textarea{
+    min-height:100px;
+    resize:none;
+}
+
+.register-btn{
+    background:#d90429;
+    color:white;
+    border:none;
+    padding:14px;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.register-btn:hover{
+    background:#b60320;
+}
+
+
+.find-donor-container{
+    max-width:1200px;
+    margin:100px auto;
+    padding:20px;
+}
+
+.find-donor-container h2{
+    text-align:center;
+    color:#d90429;
+    margin-bottom:20px;
+}
+
+.search-box{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    margin-bottom:30px;
+    font-size:16px;
+}
+
+.donor-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(320px,1fr));
+    gap:25px;
+    align-items:start;
+}
+
+.donor-card{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+    overflow-wrap:break-word;
+    word-break:break-word;
+    min-height:220px;
+}
+
+.donor-card:hover{
+    transform:translateY(-5px);
+}
+
+.donor-card h3{
+    color:#d90429;
+    margin-bottom:10px;
+}
+
+.donor-card p{
+    margin:8px 0;
+    line-height:1.6;
+}
+
+
+.error-text {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+
+.delete-btn{
+
+    width:100%;
+    margin-top:15px;
+    padding:10px;
+
+    background:#d90429;
+    color:white;
+
+    border:none;
+    border-radius:8px;
+
+    cursor:pointer;
+    font-size:16px;
+}
+
+.delete-btn:hover{
+
+    background:#a0001c;
+
+}
